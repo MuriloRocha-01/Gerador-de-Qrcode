@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    outline: none; 
+}
+
+body{
+     background-color: #FFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+main{
+    background-color: #E4F3F3;
+    display: flex;
+    width: 70%;
+    height: 600px;
+    border-radius: 10px;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    margin: 20px 0;
+}
+
+.container-left{
+    background-color: #FFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 8px;
+}
+.container-left a {
+    text-align: center;
+    text-decoration: none;
+    color: #FFF;
+    background-color: #3C3C3C;
+    transition: 0.3s;
+    padding: 12px;
+    margin: 0 200px;
+    border-radius: 20px;
+}
+.container-left a:hover{
+    background-color: #6e6e6e;
+}
+
+.container-right{
+    background-color: #FFF;
+    text-align: center;
+    width: 50%;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.container-right input{
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    width: 70%;
+    transition: 0.3s;
+}
+.container-right input:focus {
+    border: #9ccc97 solid 2px;
+    box-shadow: 0 0 6px rgba(76, 175, 80, 0.4);
+}
+.container-right button{
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: #3C3C3C;
+    color: white;
+    cursor: pointer;
+    width: 40%;
+    transition: 0.3s;
+}
+.container-right button:hover{
+    background-color: #6e6e6e;
+}
+.container-right p {
+    color: #A1A1A1;
+    margin: 20px 0;
+}
+.container-right h2{
+    color: #3C3C3C;
+}
+canvas {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    display: block;
+}
+@media (max-width: 900px) {
+    main{
+        display: flex;
+        flex-direction: column;
+    }
+    .container-left{
+     width: 100%;
+    }
+    .container-left a{
+        margin: 0 30px;
+    }
+    .container-right{
+       width: 100%;
+    }
+    canvas{
+        width: 70%;
+        height: 30%;
+    }
+}
+
+@media (max-width: 1200px){
+     canvas{
+        width: 100%;
+        height: 70%;
+    }
+}
+
+@media (max-width: 1500px){
+    .container-left a{
+        margin: 0 30px;
+    }
+    canvas{
+        max-width: 80%;
+        max-height: 90%;
+    }
+}
+@media (max-width: 600px){
+    h1{
+        font-size: 1.5rem;
+    }
+}
